@@ -1,0 +1,45 @@
+[
+    {
+        "name": "Canon amélioré",
+        "ID": 0,
+        "price": 3,
+        "rarety": 0,
+        "signal": 0,
+        "stats": {
+            "boost": 10
+        }
+    },
+    {
+        "name": "Grosse hache",
+        "ID": 1,
+        "price": 5,
+        "rarety": 1,
+        "signal": 1,
+        "stats": {
+            "boost": 100,
+            "proba": 10
+        }
+    },
+    {
+        "name": "Dynamite fixée",
+        "ID": 2,
+        "price": 5,
+        "rarety": 1,
+        "signal": 2,
+        "stats": {
+            "value": 8
+        }
+    },
+    {
+        "name": "Sandwich",
+        "ID": 3,
+        "price": 6,
+        "rarety": 1,
+        "signal": 3,
+        "stats": {
+            "cooldown": 480,
+            "cooldownI": 480,
+            "boost": 10
+        }
+    }
+]
