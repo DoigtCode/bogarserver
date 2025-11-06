@@ -4,7 +4,7 @@ import { Ship } from "./ship.js";
 
 export class Shop {
     constructor() {
-        this.money = 200; // 2
+        this.money = 2; // 2
 
         this.upgradeShopLevel = 1;
         this.upgradeSizeLevel = 1;
